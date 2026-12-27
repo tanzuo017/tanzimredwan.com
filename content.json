@@ -1,5 +1,84 @@
 {
-  "about": "At 14, I tried to get into research labs in Bangladesh and was turned away. Not because of ability, but because of age. Research wasn't out of reach for students. It was gatekept.\n\nI'm building **Project Q2** to make research a normal part of high school education, not a privilege for a few.\n\nI wrote *A Child's Question to Kindness*, a short novel about a child who notices kindness slowly disappearing around him and starts asking why.\n\n## Along the way\n\n- International Children's Peace Prize, Top 30 Finalist\n- IEEE conference presenter, NTU Singapore\n- National Public Speaking Champion\n- Johns Hopkins Global Health Leaders Conference Scholar\n- Harvard Undergraduate Microbiology Society Junior Fellow\n\nWritten about in The Daily Star, Prothom Alo, Dhaka Tribune, Dhaka Post, Daily Sun and Bangladesh Pratidin.\n\ncontact: tanzimredwan18[at]gmail.com",
+  "about": "At 14, I tried to get into research labs in Bangladesh and was turned away. Not because of ability, but because of age. Research wasn't out of reach for students. It was gatekept.\n\nI'm building [**Project Q2**](https://projectq2.com/) to make research a normal part of high school education, not a privilege for a few.\n\nI wrote *A Child's Question to Kindness*, a short novel about a child who notices kindness slowly disappearing around him and starts asking why.\n\n## Along the way\n\n- International Children's Peace Prize, Top 30 Finalist\n- IEEE conference presenter, NTU Singapore\n- National Public Speaking Champion\n- Johns Hopkins Global Health Leaders Conference Scholar\n- Harvard Undergraduate Microbiology Society Junior Fellow\n\nWritten about in The Daily Star, Prothom Alo, Dhaka Tribune, Dhaka Post, Daily Sun and Bangladesh Pratidin.\n\ncontact: tanzimredwan18[at]gmail.com",
+  "seo": {
+    "title": "Tanzim Redwan | Founder of Project Q2",
+    "description": "Tanzim Redwan is a Bangladeshi student researcher and the founder of Project Q2, which works to make research a normal part of high school education.",
+    "alternateName": "তানজীম রেদওয়ান",
+    "sameAs": [
+      "https://github.com/tanzuo017"
+    ]
+  },
+  "press": {
+    "bio": "Tanzim Redwan is a Bangladeshi student researcher and the founder of [Project Q2](https://projectq2.com/), which works to make research a normal part of high school education. His first paper, on adolescent malnutrition in Bangladesh, was published in *Discover Sustainability* in 2025. He was a Top 30 Finalist for the International Children's Peace Prize.",
+    "articles": [
+      {
+        "title": "Bangladeshi boy nominated for Children's Peace Prize",
+        "outlet": "Samakal English",
+        "date": "2025-11-03",
+        "url": "https://en.samakal.com/life-style/170845154/bangladeshi-boy-nominated-for-childrens-peace-prize"
+      },
+      {
+        "title": "Tanzim Redwan: The boy who turned curiosity into research",
+        "outlet": "Times of Bangladesh",
+        "date": "2025-10-26",
+        "url": "https://tob.news/tanzim-redwan-the-boy-who-turned-curiosity-into-research/"
+      },
+      {
+        "title": "স্কুলপড়ুয়া তানজীমের গবেষণা প্রকাশিত হয়েছে জার্নালে",
+        "outlet": "Prothom Alo",
+        "date": "2025-04-27",
+        "lang": "bn",
+        "url": "https://www.prothomalo.com/lifestyle/410t7oh53f"
+      },
+      {
+        "title": "High school researcher spearheads nationwide push to normalise student research",
+        "outlet": "Daily Sun",
+        "date": "",
+        "url": "https://www.daily-sun.com/bangladesh/854403/high-school-researcher-spearheads-nationwide-push-to-normalise-student-research"
+      },
+      {
+        "title": "3 Bangladeshi youths among top 30 finalists for 2025 Int’l Children’s Peace Prize",
+        "outlet": "Daily Sun",
+        "date": "",
+        "url": "https://www.daily-sun.com/post/837556"
+      }
+    ],
+    "papers": [
+      {
+        "title": "Machine learning in stock market forecasting: a comprehensive review",
+        "authors": [
+          "Moksh Khemka",
+          "Kamal Haddad",
+          "Tanzim Redwan",
+          "Adib Ahmed"
+        ],
+        "journal": "Discover Computing",
+        "date": "2026-09-03",
+        "url": "https://doi.org/10.1007/s10791-026-10491-5"
+      },
+      {
+        "title": "PatchNet-BiLSTM: Lightweight Sequential Model for Automated Diabetic Retinopathy Grading",
+        "authors": [
+          "Tanzim Redwan",
+          "Dhanya Sudarsan"
+        ],
+        "journal": "5th International Conference on Robotics, Automation, and Artificial Intelligence (RAAI), IEEE",
+        "conference": true,
+        "date": "2025-12-18",
+        "url": "https://doi.org/10.1109/RAAI67517.2025.11423078"
+      },
+      {
+        "title": "Analyzing the socio-economic factors of adolescent malnutrition in Bangladesh using Best Worst Method",
+        "authors": [
+          "Tanzim Redwan",
+          "Md. Abdus Shabur"
+        ],
+        "journal": "Discover Sustainability",
+        "date": "2025-04-08",
+        "url": "https://doi.org/10.1007/s43621-025-01121-z"
+      }
+    ]
+  },
   "links": [
     {
       "label": "Google Scholar",

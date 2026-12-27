@@ -3,122 +3,104 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Tanzim Redwan</title>
-<meta name="description" content="Tanzim Redwan: research, Project Q2, and notes.">
+<!-- build:head -->
+<title>Tanzim Redwan | Founder of Project Q2</title>
+<meta name="description" content="Tanzim Redwan is a Bangladeshi student researcher and the founder of Project Q2, which works to make research a normal part of high school education.">
+<link rel="canonical" href="https://tanzimredwan.com/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Tanzim Redwan | Founder of Project Q2">
+<meta property="og:description" content="Tanzim Redwan is a Bangladeshi student researcher and the founder of Project Q2, which works to make research a normal part of high school education.">
+<meta property="og:url" content="https://tanzimredwan.com/">
+<meta property="og:site_name" content="Tanzim Redwan">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Person",
+   "@id": "https://tanzimredwan.com/#person",
+   "name": "Tanzim Redwan",
+   "alternateName": "তানজীম রেদওয়ান",
+   "url": "https://tanzimredwan.com/",
+   "description": "Tanzim Redwan is a Bangladeshi student researcher and the founder of Project Q2, which works to make research a normal part of high school education.",
+   "jobTitle": "Founder",
+   "worksFor": {
+    "@id": "https://projectq2.com/#organization"
+   },
+   "award": "International Children's Peace Prize, Top 30 Finalist",
+   "sameAs": [
+    "https://scholar.google.com/citations?user=TUEInOoAAAAJ&hl=en",
+    "https://bd.linkedin.com/in/tanzimredwan2434",
+    "https://github.com/tanzuo017"
+   ]
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://projectq2.com/#organization",
+   "name": "Project Q2",
+   "url": "https://projectq2.com/",
+   "founder": {
+    "@id": "https://tanzimredwan.com/#person"
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://tanzimredwan.com/#website",
+   "url": "https://tanzimredwan.com/",
+   "name": "Tanzim Redwan",
+   "publisher": {
+    "@id": "https://tanzimredwan.com/#person"
+   }
+  },
+  {
+   "@type": "ProfilePage",
+   "@id": "https://tanzimredwan.com/#page",
+   "url": "https://tanzimredwan.com/",
+   "name": "Tanzim Redwan | Founder of Project Q2",
+   "isPartOf": {
+    "@id": "https://tanzimredwan.com/#website"
+   },
+   "mainEntity": {
+    "@id": "https://tanzimredwan.com/#person"
+   }
+  }
+ ]
+}
+</script>
+<!-- /build:head -->
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231d1c1a'/%3E%3Ctext x='16' y='22' font-family='Helvetica,Arial,sans-serif' font-size='16' font-weight='600' fill='%23f9f7f3' text-anchor='middle'%3ETR%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap">
-<style>
-/* One narrow reading column: name left, two-word nav right, nothing else competing. */
-:root {
-  --bg: #f9f7f3;
-  --fg: #1d1c1a;
-  --muted: #8b8780;
-  --faint: #b3afa7;
-  --rule: #e6e2da;
-  --accent: #2b4bd6;
-  --sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
-  color-scheme: light;
-}
-@media (prefers-color-scheme: dark) {
-  :root { --bg: #161614; --fg: #ebe8e2; --muted: #8f8b84; --faint: #66635e; --rule: #2a2926; --accent: #8ea2ff; color-scheme: dark; }
-}
-* { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; }
-body {
-  margin: 0; background: var(--bg); color: var(--fg);
-  font-family: var(--sans); font-size: 17px; line-height: 1.75;
-  -webkit-font-smoothing: antialiased;
-}
-.wrap {
-  max-width: 660px; margin: 0 auto;
-  padding-left: max(16px, env(safe-area-inset-left, 0px));
-  padding-right: max(16px, env(safe-area-inset-right, 0px));
-  padding-block: 64px 96px;
-}
-header { display: flex; justify-content: space-between; align-items: baseline; gap: 24px; flex-wrap: wrap; margin-bottom: 56px; }
-.name { font-size: 21px; font-weight: 500; letter-spacing: -0.01em; color: var(--fg); text-decoration: none; }
-nav { display: flex; gap: 28px; font-size: 18px; }
-nav a { position: relative; color: var(--muted); text-decoration: none; padding-bottom: 2px; transition: color 0.25s ease; }
-nav a::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1.5px; background: var(--fg); transform: scaleX(0); transform-origin: left; transition: transform 0.35s cubic-bezier(.2,.7,.2,1); }
-nav a:hover { color: var(--fg); }
-nav a[aria-current="page"] { color: var(--fg); }
-nav a[aria-current="page"]::after { transform: scaleX(1); }
-a { color: inherit; }
-a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 3px; }
-
-.prose p { margin: 0 0 1.4em; }
-.prose a { text-decoration: none; border-bottom: 1px solid var(--faint); transition: border-color 0.2s ease; }
-.prose a:hover { border-bottom-color: var(--fg); }
-.prose h2 { font-size: 17px; font-weight: 500; margin: 2.2em 0 0.6em; }
-.prose blockquote { margin: 0 0 1.4em; padding-left: 18px; border-left: 2px solid var(--rule); color: var(--muted); }
-.prose ul { margin: 0 0 1.4em; padding-left: 1.1em; }
-.prose li { margin-bottom: 0.3em; }
-.prose figure { margin: 2em 0 2.2em; }
-.prose figure img { display: block; width: 100%; max-width: 100%; height: auto; }
-.prose figcaption { font-size: 14px; color: var(--muted); margin-top: 10px; line-height: 1.6; }
-
-hr.rule { border: 0; border-top: 1px solid var(--rule); margin: 56px 0 40px; }
-.label { font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--faint); margin: 0 0 24px; font-weight: 400; }
-
-.list { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
-.list a { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 12px 0; text-decoration: none; }
-.list .t { border-bottom: 1px solid transparent; min-width: 0; transition: border-color 0.2s ease; }
-.list a:hover .t { border-bottom-color: var(--fg); }
-.list .y { font-size: 14px; color: var(--faint); font-variant-numeric: tabular-nums; flex: none; }
-
-.quotes { display: grid; gap: 36px; }
-.quote p { margin: 0; }
-.quote .src { font-size: 15px; color: var(--faint); margin-top: 8px; }
-
-.empty { color: var(--muted); margin: 0; }
-
-.note-head h1 { font-size: 26px; font-weight: 500; letter-spacing: -0.015em; line-height: 1.3; margin: 0 0 8px; text-wrap: balance; }
-.note-head .date { color: var(--faint); font-size: 14px; margin-bottom: 40px; font-variant-numeric: tabular-nums; }
-.back { display: inline-block; margin-top: 40px; color: var(--muted); text-decoration: none; font-size: 15px; transition: color 0.2s ease, transform 0.25s ease; }
-.back:hover { color: var(--fg); transform: translateX(-3px); }
-
-.links { display: flex; gap: 28px; flex-wrap: wrap; font-size: 16px; }
-.links a { color: var(--muted); text-decoration: none; transition: color 0.2s ease; }
-.links a:hover { color: var(--fg); }
-
-@media (max-width: 480px) {
-  .wrap { padding-block: 40px 96px; }
-  header { margin-bottom: 40px; }
-  body { font-size: 16px; }
-}
-@keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
-@media (prefers-reduced-motion: no-preference) {
-  #view.enter > *, #view.enter .list > li, #view.enter .quotes > .quote { animation: rise 0.5s cubic-bezier(.2,.7,.2,1) both; }
-  #view.enter > *:nth-child(2) { animation-delay: 50ms; }
-  #view.enter > *:nth-child(3) { animation-delay: 90ms; }
-  #view.enter > *:nth-child(n+4) { animation-delay: 120ms; }
-  #view.enter .list > li:nth-child(2), #view.enter .quotes > .quote:nth-child(2) { animation-delay: 70ms; }
-  #view.enter .list > li:nth-child(3), #view.enter .quotes > .quote:nth-child(3) { animation-delay: 110ms; }
-  #view.enter .list > li:nth-child(n+4), #view.enter .quotes > .quote:nth-child(n+4) { animation-delay: 150ms; }
-}
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { transition: none !important; animation: none !important; }
-}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div class="wrap">
   <header>
     <a class="name" href="#about">Tanzim Redwan</a>
     <nav aria-label="Main">
-      <a href="#about" id="nav-about">about</a>
+      <a href="#about" id="nav-about" aria-current="page">about</a>
+      <a href="press/">press</a>
       <a href="#notes" id="nav-notes">notes</a>
     </nav>
   </header>
-  <main id="view"><noscript><p>This site needs JavaScript to show its content.</p></noscript></main>
+  <main id="view"><!-- build:about --><section class="prose"><p>At 14, I tried to get into research labs in Bangladesh and was turned away. Not because of ability, but because of age. Research wasn&#39;t out of reach for students. It was gatekept.</p><p>I&#39;m building <a href="https://projectq2.com/" target="_blank" rel="noopener"><strong>Project Q2</strong></a> to make research a normal part of high school education, not a privilege for a few.</p><p>I wrote <em>A Child&#39;s Question to Kindness</em>, a short novel about a child who notices kindness slowly disappearing around him and starts asking why.</p><h2>Along the way</h2><ul><li>International Children&#39;s Peace Prize, Top 30 Finalist</li><li>IEEE conference presenter, NTU Singapore</li><li>National Public Speaking Champion</li><li>Johns Hopkins Global Health Leaders Conference Scholar</li><li>Harvard Undergraduate Microbiology Society Junior Fellow</li></ul><p>Written about in The Daily Star, Prothom Alo, Dhaka Tribune, Dhaka Post, Daily Sun and Bangladesh Pratidin.</p><p>contact: tanzimredwan18[at]gmail.com</p></section><hr class="rule"><div class="links"><a href="https://scholar.google.com/citations?user=TUEInOoAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a><a href="https://bd.linkedin.com/in/tanzimredwan2434" target="_blank" rel="noopener">LinkedIn</a></div><!-- /build:about --></main>
 </div>
 <script>
 (function () {
   "use strict";
   var DATA = { about: "", notes: [], quotes: [], links: [] };
   var view = document.getElementById("view");
+  var HOME_TITLE = document.title;
+  // The About text is already in the page (build.py puts it there). Only redraw when something differs.
+  function show(h) {
+    var probe = document.createElement("main");
+    probe.innerHTML = h;
+    var same = probe.innerHTML === view.innerHTML.replace(/<!--[\s\S]*?-->/g, "").trim();
+    if (!same) view.innerHTML = h;
+    return !same;
+  }
 
   function esc(s) {
     return String(s).replace(/[&<>"']/g, function (c) {
@@ -173,7 +155,7 @@ hr.rule { border: 0; border-top: 1px solid var(--rule); margin: 56px 0 40px; }
         return '<a href="' + esc(l.url) + '" target="_blank" rel="noopener">' + esc(l.label) + "</a>";
       }).join("") + "</div>";
     }
-    view.innerHTML = h;
+    return show(h);
   }
   function renderNotes() {
     var notes = sortedNotes();
@@ -216,9 +198,10 @@ hr.rule { border: 0; border-top: 1px solid var(--rule); margin: 56px 0 40px; }
     var isNotes = hash === "notes" || !!note;
     document.getElementById("nav-about").setAttribute("aria-current", isNotes ? "false" : "page");
     document.getElementById("nav-notes").setAttribute("aria-current", isNotes ? "page" : "false");
-    document.title = "Tanzim Redwan";
+    document.title = HOME_TITLE;
     var done = note ? renderNote(note) : (hash === "notes" ? renderNotes() : renderAbout());
-    Promise.resolve(done).then(function () {
+    Promise.resolve(done).then(function (changed) {
+      if (changed === false) return;
       view.classList.remove("enter");
       void view.offsetWidth;
       view.classList.add("enter");
@@ -229,7 +212,7 @@ hr.rule { border: 0; border-top: 1px solid var(--rule); margin: 56px 0 40px; }
   fetch("content.json", { cache: "no-cache" })
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(function (d) { DATA = d; route(); })
-    .catch(function () { view.innerHTML = '<p class="empty">The page could not load its content. Please refresh.</p>'; });
+    .catch(function () { if (!/^(#about)?$/.test(location.hash)) view.innerHTML = '<p class="empty">The page could not load its content. Please refresh.</p>'; });
 })();
 </script>
 </body>

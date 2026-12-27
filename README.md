@@ -1,6 +1,6 @@
 # tanzimredwan.com
 
-Personal website of Tanzim Redwan: a plain static site (no build step) that Hostinger can serve straight from this
+Personal website of Tanzim Redwan: a plain static site that Hostinger can serve straight from this
 repository.
 
 ## What's where
@@ -8,11 +8,19 @@ repository.
 | Path | What it holds |
 |---|---|
 | `index.html` | The whole site: design, layout and the code that shows the content |
-| `content.json` | About text, footer links, the list of notes, and quotes |
+| `content.json` | About text, press page, search details, footer links, the list of notes, and quotes |
+| `style.css` | The design, shared by both pages |
+| `build.py` | Copies the text from `content.json` into the pages so search engines can read it |
+| `press/index.html`, `robots.txt`, `sitemap.xml` | Made by `build.py`; do not edit by hand |
 | `notes/*.md` | One file per note, written in simple Markdown |
 | `images/` | Pictures used in notes |
 
 ## Editing (all of it can be done on github.com, no code)
+
+**After changing About, press, search details or footer links:** run `python3 build.py` in this folder and commit what it
+changes. Visitors see About edits without it, but the press page and what search engines read only update when it runs.
+
+**Press page:** edit `"press"` in `content.json`. Leave `"date"` empty if you do not know it.
 
 **About page:** edit `"about"` in `content.json`. Keep line breaks as `\n`; a blank line between paragraphs is `\n\n`.
 
