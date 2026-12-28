@@ -1,0 +1,10 @@
+# How long browsers keep files, and "no-transform" so the host serves the drawings as they are.
+# Pages and content.json are left alone, so edits show up straight away.
+<IfModule mod_headers.c>
+  <FilesMatch "\.(webp|png|jpe?g)$">
+    Header set Cache-Control "public, max-age=2592000, no-transform"
+  </FilesMatch>
+  <FilesMatch "\.woff2$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+</IfModule>

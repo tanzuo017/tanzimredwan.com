@@ -211,7 +211,7 @@ def book_html(book):
 
 def press_html(index):
     icon = re.search(r'<link rel="icon".*?>\n', index)[0]
-    fonts = "".join(re.findall(r'<link rel="(?:preconnect|stylesheet)" href="https://fonts.*?>\n', index))
+    fonts = re.search(r'<link rel="preload" href="fonts/.*?>\n', index)[0].replace('href="fonts/', 'href="../fonts/')
     articles = "\n".join(row(a, a["outlet"]) for a in press["articles"])
     papers = "\n".join(row(p, p["journal"]) for p in press["papers"])
     desc = "News coverage, published research and a short bio of Tanzim Redwan, founder of Project Q2."
