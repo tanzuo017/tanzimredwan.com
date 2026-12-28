@@ -5,6 +5,7 @@ Run after editing content.json:  python3 build.py
 Updates: index.html (between the build: markers), press/index.html, robots.txt, sitemap.xml
 """
 import datetime
+import hashlib
 import html
 import json
 import pathlib
@@ -15,6 +16,8 @@ SITE = "https://tanzimredwan.com/"
 Q2 = "https://projectq2.com/"
 PERSON, ORG = SITE + "#person", Q2 + "#organization"
 TODAY = datetime.date.today().isoformat()
+# Browsers keep style.css for a week, so its address changes whenever the design does.
+STYLE = "style.css?v=" + hashlib.md5((ROOT / "style.css").read_bytes()).hexdigest()[:8]
 
 data = json.loads((ROOT / "content.json").read_text(encoding="utf-8"))
 seo, press = data["seo"], data["press"]
@@ -218,7 +221,7 @@ def press_html(index):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-{head("Press | Tanzim Redwan", desc, SITE + "press/", "press")}{icon}{fonts}<link rel="stylesheet" href="../style.css">
+{head("Press | Tanzim Redwan", desc, SITE + "press/", "press")}{icon}{fonts}<link rel="stylesheet" href="../{STYLE}">
 </head>
 <body>
 <div class="wrap">
@@ -255,6 +258,7 @@ index_path = ROOT / "index.html"
 index = index_path.read_text(encoding="utf-8")
 index = fill(index, "head", "\n" + head(seo["title"], seo["description"], SITE, "home"))
 index = fill(index, "about", about_html())
+index = re.sub(r'href="style\.css[^"]*"', f'href="{STYLE}"', index)
 index_path.write_text(index, encoding="utf-8")
 
 (ROOT / "press").mkdir(exist_ok=True)

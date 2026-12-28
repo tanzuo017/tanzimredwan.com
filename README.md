@@ -9,7 +9,7 @@ repository.
 |---|---|
 | `index.html` | The whole site: design, layout and the code that shows the content |
 | `content.json` | About text, press page, search details, footer links, the list of notes, and quotes |
-| `style.css` | The design, shared by both pages |
+| `style.css` | The design, shared by both pages. Run `python3 build.py` after changing it, so past visitors get the new version |
 | `build.py` | Copies the text from `content.json` into the pages so search engines can read it |
 | `press/index.html`, `robots.txt`, `sitemap.xml` | Made by `build.py`; do not edit by hand |
 | `notes/*.md` | One file per note, written in simple Markdown |
