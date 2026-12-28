@@ -13,7 +13,7 @@ repository.
 | `build.py` | Copies the text from `content.json` into the pages so search engines can read it |
 | `press/index.html`, `robots.txt`, `sitemap.xml` | Made by `build.py`; do not edit by hand |
 | `notes/*.md` | One file per note, written in simple Markdown |
-| `images/` | Pictures used in notes |
+| `images/` | Pictures used in notes; `images/art/` holds the comic panels and the book drawings |
 
 ## Editing (all of it can be done on github.com, no code)
 
@@ -21,8 +21,24 @@ repository.
 changes. Visitors see About edits without it, but the press page and what search engines read only update when it runs.
 
 **Press page:** edit `"press"` in `content.json`. Leave `"date"` empty if you do not know it.
+For an article in Bengali, write the English headline in `"title"`, the Bengali one in `"original"`, and add `"lang": "bn"`;
+the page then shows (BN) after the headline.
 
 **About page:** edit `"about"` in `content.json`. Keep line breaks as `\n`; a blank line between paragraphs is `\n\n`.
+
+**Pictures on the About page:** the files live in `images/art/` and are placed by lines in `"about"` that start with `[[`:
+`[[kind | images/art/file.png 1200x666 | description | caption]]`. The two numbers are the file's width and height in pixels;
+the picture shows at half that size. The caption is optional. The kinds are `hero` (opening panel, each line of text under it
+becomes a caption box), `beside` (text on the left, framed picture on the right), `side` (the same without a frame), `wide`
+(heading above a full-width picture), and `pair` or `four` (rows of pictures: repeat `file | description` for each one). `[[why]]` has no picture: white text on a black panel.
+Text for a section goes on the lines straight under its `[[ ]]` line: `## ` for the heading, `- ` for list items.
+A `- ` list on its own, with blank lines around it, becomes a row of boxes (the three Project Q2 programs); start each with a `**name**`.
+
+**Search and AI answers:** `build.py` writes the page title, description, share image (`"seo"."image"`, 1200x630), structured data
+(person, organization, book, papers) and the sitemap. Run it before publishing so those match the page.
+
+**The book on the press page:** edit `"book"` inside `"press"` in `content.json` (text, publisher logo, photo, cover, three panels, credit),
+then run `build.py`. The drawings are from the novel, so keep the credit line with them.
 
 **Footer links:** edit `"links"` in `content.json`. A link with an empty `"url"` is hidden (Google Scholar is waiting for
 its link).
